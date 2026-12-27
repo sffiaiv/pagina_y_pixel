@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - pagina y pixel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="assets/img/logo.png"alt="Pagina y Pixel"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="index.html#categorias">Categorias</a></li>
+                <li><a href="contacto.html">contacto</a></li>
+                <li><a href="carrito.html">Ir al carrito</a></li>
+            </ul>
+          <a href="carrito.html" class="carrito-icono">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="contador-carrito">0</span>
+          <span class="tooltip-texto">Ver tu carrito de compras</span>
+         </a>
+        </nav>
+    </header>
+    <main>
+        <h2>Tu Carrito De Compras</h2>
+        <section id="lista-carrito"></section>
+        <div id="resumen-carrito">
+            <p>Total <span id="total-precio">0</span>Gs</p>
+            <button id="btn-vaciar">Vaciar Carrito</button>
+            <a href="checkout.html"><button id="btn-checkout">Ir al checkout</button></a>
+        </div>
+    </main>
+    <footer>
+    <section>
+        <h2>¡Sucribite y recibí todas nuestras novedades!</h2>
+        <form id="form-suscripcion">
+            <label for="correo_news">Email:</label>
+            <input type="email" id="correo_news" name="correo_news" placeholder="Ingresa tu e-mail">
+            <button type="submit">Suscribirme</button>
+            <p id="mensaje-suscripcion" class="mensaje"></p>
+        </form>
+    </section>
+    <p> Todos los derechos Reservados || codesquad</p>
+    </footer>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

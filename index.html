@@ -1,0 +1,99 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina y Pixel</title>
+    <link rel="icon" href="assets/img/icono.png" type="image/png" class="iconito">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/img/logo.png">
+        </div>
+        <div class="buscador tooltip">
+            <form role="search">
+                <input type="search" placeholder="Busca un libro..." class="caja-buscador">
+                <button type="submit" class="boton-buscar"><img src="assets/img/buscar.png" alt="Buscar" style="width: 20px; height: 20px;"></button>
+            </form>
+            <span class="tooltip-texto">Buscá por título o autor</span>
+             </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="index.html#categorias">Categorias</a></li>
+                <li><a href="contacto.html">contacto</a></li>
+                <li><a href="carrito.html">Ir al carrito</a></li>
+            </ul>
+        <a href="carrito.html" class="carrito-icono tooltip">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="contador-carrito">0</span>
+          <span class="tooltip-texto">Ver tu carrito de compras</span>
+         </a>
+        </nav>
+    </header>
+    <main>
+        <section id="destacados">
+            <h2>Libros Destacados</h2>
+            <div id="contenedor-destacados"></div>
+        </section>
+        <section id="categorias">
+             <h2>Categorías</h2>
+             <label for="filtro_categoria" class="tooltip">
+                Filtrar por categoría:
+                <span class="tooltip-texto">Elegí un género para filtrar los libros</span>
+             </label>
+     <select id="filtro_categoria" class="cate">
+          <option value="todos">Todos</option>
+          <option value="fantasia">Fantasía</option>
+          <option value="novelas">Novelas</option>
+          <option value="thrillers">Thrillers</option>
+          <option value="accion">Accion y aventura</option>
+          <option value="terror">Terror</option>
+          <option value="romance">Romance</option>
+          <option value="ciencia_ficcion">Ciencia Ficcion</option>
+          <option value="clasicos">Clasicos</option>
+          <option value="comics_mangas">Comics y mangas</option>
+          <option value="desarrollo_personal">Desarrollo Personal</option>
+          <option value="historicos">Historicos</option>
+          <option value="infantil">Infantiles - niños </option>
+
+    </select>
+        </section>
+            <section id="contenedor_productos"></section>
+    </main>
+    <div id="modal" class="modal-overlay">
+        <div class="modal-contenido">
+            <button id="cerrar-modal">X</button>
+            <img id="modal-imagen" src="" alt="">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-autor"></p>
+            <p id="modal-paginas"></p>
+            <p id="modal-editorial"></p>
+            <p id="modal-sinopsis"></p>
+            <button id="btn-ver-mas">Ver más</button>
+            <p id="modal-precio"></p>
+            <button id="modal-carrito">Agregar al carrito</button>
+        </div>
+    </div>
+    <footer>
+    <section>
+        <h2>¡Sucribite y recibí todas nuestras novedades!</h2>
+        <form id="form-suscripcion">
+            <label for="correo_news">Email:</label>
+            <input type="email" id="correo_news" name="correo_news" placeholder="Ingresa tu e-mail">
+            <button type="submit">Suscribirme</button>
+            <p id="mensaje-suscripcion" class="mensaje"></p>
+        </form>
+    </section>
+    <p> Todos los derechos Reservados || codesquad</p>
+    </footer>
+    <script src="js/libros.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Pagina y Pixel</title>
+    <link rel="icon" href="assets/img/icono.png" type="image/png" class="iconito">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">   
+            <a href="index.html"><img src="assets/img/logo.png"alt="Pagina y Pixel"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="index.html#categorias">Categorias</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="carrito.html">Ir al carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contacto-main">
+        <h2>Contactanos</h2>
+
+        <form>
+            <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+            </div>
+
+            <div class="campo">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" placeholder="¿En qué te podemos ayudar?">
+            </div>
+
+            <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
+            </div>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <p id="mensaje-contacto"></p>
+    </main>
+
+<footer>
+    <section>
+        <h2>¡Sucribite y recibí todas nuestras novedades!</h2>
+        <form id="form-suscripcion">
+            <label for="correo_news">Email:</label>
+            <input type="email" id="correo_news" name="correo_news" placeholder="Ingresa tu e-mail">
+            <button type="submit">Suscribirme</button>
+            <p id="mensaje-suscripcion" class="mensaje"></p>
+        </form>
+    </section>
+    <p> Todos los derechos Reservados || codesquad</p>
+    </footer>
+    <script src="js/contacto.js"></script>
+    
+</body>
+</html>

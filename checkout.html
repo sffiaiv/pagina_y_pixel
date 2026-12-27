@@ -1,0 +1,128 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Paxina y Pixel </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/site.webmanifest">
+</head>
+<body>
+     <header>
+       <div class="logo">
+            <a href="index.html"><img src="assets/img/logo.png"alt="Pagina y Pixel"></a>
+        </div>
+            <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html>Nosotros</a></li>
+                <li><a href="index.html#categorias">Categorias</a></li>
+                <li><a href="contacto.html">contacto</a></li>
+                <li><a href="carrito.html">Ir al carrito</a></li>
+            </ul>
+          <a href="carrito.html" class="carrito-icono">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="contador-carrito">0</span>
+         </a>
+        </nav>
+    </header>
+    <main id="Checkout-main">
+        <div id="mensaje-exito" class="oculto">
+            <div class="exito-contenido">
+                <p>📦</p>
+                <h2>Gracias por tu compra! </h2>
+                <p>Te contactaremos pronto.</p>
+                <a href="index.html"><button class="btn-seguir">Seguir comprando</button></a>
+            </div>
+        </div>
+        <div id="formulario-checkout">
+            <h2>Finalizar Compra</h2>
+            <div class="Checkout-grid">
+                <section class="Checkout-seccion">
+                    <h3>Datos Personales</h3>
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" placeholder="Tu nombre" required>
+                        <span class="error-msg" id="error-nombre"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="apellido"> Apellido</label>
+                        <input type="text" id="apellido" placeholder="Tu apellido" required>
+                        <span class="error-msg" id="error-apellido"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="tu@email.com" required>
+                        <span class="error-msg" id="error-email"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" placeholder="Ej: 0981 123 456" maxlength="15">
+                        <span class="error-msg" id="error-telefono"></span>
+                    </div>
+                </section>
+                <section class="Checkout-seccion">
+                    <h3>Datos de envío</h3>
+                    <div class="campo">
+                        <label for="direccion">Dirección</label>
+                        <input type="text" id="direccion" placeholder="Calle y numero" required>
+                    </div>
+                    <div class="campo">
+                        <label for="departamento">Departamento</label>
+                        <input type="text" id="departamento" placeholder="Tu departamento">
+                    </div>
+                </section>
+                <section class="Checkout-seccion">
+                    <h3>Método de Pago</h3>
+                    <div class="campo-radio">
+                        <label>
+                            <input type="radio" name="pago" value="tarjeta" checked>
+                            Tarjeta de crédito / débito
+                        </label>
+                    </div>
+                    <div class="campo-radio">
+                        <label>
+                            <input type="radio" name="pago" value="transferencia">
+                            Transferencia bancaria
+                        </label>
+                    </div>
+                    <div class="campo-radio">
+                        <label>
+                            <input type="radio" name="pago" value="efectivo">
+                            Efectivo al recibir
+                        </label>
+                    </div>
+                </section>
+                <section class="Checkout-seccion resumen-orden">
+                    <h3>Resumen de tu orden</h3>
+                    <div id="resumen-items"></div>
+                    <div class="resumen-total">
+                        <p>Total: <span id="resumen-total-precio">0</span> Gs</p>
+                    </div>
+                    <button id="btn-confirmar">Confirmar pedido</button>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+    <section>
+        <h2>¡Sucribite y recibí todas nuestras novedades!</h2>
+        <form id="form-suscripcion">
+            <label for="correo_news">Email:</label>
+            <input type="email" id="correo_news" name="correo_news" placeholder="Ingresa tu e-mail">
+            <button type="submit">Suscribirme</button>
+            <p id="mensaje-suscripcion" class="mensaje"></p>
+        </form>
+    </section>
+    <p> Todos los derechos Reservados || codesquad</p>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

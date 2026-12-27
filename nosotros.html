@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Pagina y Pixel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="assets/img/logo.png"alt="Pagina y Pixel"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="index.html#categorias">Categorias</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="carrito.html">Ir al carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero-nosotros">
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos una librería online nacida de la pasión por la lectura y el amor por las historias que transforman vidas.</p>
+        </section>
+
+        <section id="nuestra-historia">
+            <h2>Nuestra historia</h2>
+            <p>Pagina y Pixel nació en 2024 con una idea simple: acercar los mejores libros a quienes más los necesitan. Lo que empezó como un pequeño emprendimiento entre amigos se convirtió en una tienda con miles de títulos disponibles para todo tipo de lectores.</p>
+            <p>Creemos que cada libro es una puerta a un mundo nuevo, y queremos que esa puerta esté al alcance de todos.</p>
+        </section>
+
+        <section id="valores">
+            <h2>Nuestros valores</h2>
+            <div class="valores-grid">
+                <article class="valor-card">
+                    <h3>Pasión</h3>
+                    <p>Amamos los libros tanto como vos. Cada título que ofrecemos fue elegido con cuidado.</p>
+                </article>
+                <article class="valor-card">
+                    <h3>Accesibilidad</h3>
+                    <p>Queremos que leer sea para todos. Por eso trabajamos para ofrecer los mejores precios.</p>
+                </article>
+                <article class="valor-card">
+                    <h3>Comunidad</h3>
+                    <p>Más que una tienda, somos un espacio para lectores que quieren compartir su amor por la lectura.</p>
+                </article>
+                <article class="valor-card">
+                    <h3>Confianza</h3>
+                    <p>Tu compra es segura. Trabajamos para que tu experiencia sea simple y transparente.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="equipo">
+            <h2>Nuestro equipo</h2>
+            <div class="equipo-grid">
+                <article class="miembro">
+                    <div class="avatar">MA</div>
+                    <h3>Milagros Alcaraz</h3>
+                    <p>Cofundadora y lectora empedernida. Fan incondicional de la fantasía épica.</p>
+                </article>
+                <article class="miembro">
+                    <div class="avatar">SV</div>
+                    <h3>Sofía Vargas</h3>
+                    <p>Encargado de tecnología. Desarrollador y lector de ciencia ficción.</p>
+                </article>
+                <article class="miembro">
+                    <div class="avatar">MG</div>
+                    <h3>Manuel Galeano</h3>
+                    <p>Atención al cliente y comunidad. Especialista en literatura latinoamericana.</p>
+                </article>
+                <article class="miembro">
+                    <div class="avatar">BB</div>
+                    <h3>Blas Benega</h3>
+                    <p>Atención al cliente y comunidad. Especialista en literatura clásica.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto-cta">
+            <h2>¿Querés saber más?</h2>
+            <p>Estamos siempre disponibles para responder tus preguntas.</p>
+            <a href="contacto.html"><button>Contactanos</button></a>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <h2>¡Suscribite y recibí todas nuestras novedades!</h2>
+             <form id="form-suscripcion">
+            <label for="correo_news">Email:</label>
+            <input type="email" id="correo_news" name="correo_news" placeholder="Ingresa tu e-mail">
+            <button type="submit">Suscribirme</button>
+            <p id="mensaje-suscripcion" class="mensaje"></p>
+        </form>
+        </section>
+        <p>Todos los derechos reservados || codesquad</p>
+    </footer>
+    <script src="js/suscripcion.js"></script>
+</body>
+</html>
