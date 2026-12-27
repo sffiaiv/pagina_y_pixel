@@ -1,7 +1,6 @@
 # Página y Píxel
 Front-end de una librería online. Proyecto universitario en equipo.
 
-**Ver la página:** https://sffiaiv.github.io/pagina-y-pixel/
 
 ## Funciones
 - Catálogo dinámico de libros
